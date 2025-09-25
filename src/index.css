@@ -1,0 +1,111 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #6200ea;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem auto;
+  max-width: 500px;
+}
+
+textarea {
+  padding: 0.5rem;
+  font-size: 1rem;
+  resize: vertical;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #6200ea;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3700b3;
+}
+
+.note-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 1rem auto;
+}
+
+.note {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.note p {
+  margin: 0 0 0.5rem 0;
+}
+
+.note button {
+  margin-right: 0.5rem;
+  background-color: #03dac6;
+}
+
+.note button:last-child {
+  background-color: #cf6679;
+}
+
+.note {
+  background-color: white;
+}
+
+.note-title {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.note-title h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.note-content p {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.note-actions {
+  margin-top: 0.5rem;
+}
+
+.note-actions button {
+  margin-right: 0.5rem;
+  background-color: #03dac6;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.note-actions button:last-child {
+  background-color: #cf6679;
+}
